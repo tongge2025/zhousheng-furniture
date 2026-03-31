@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>周生家具 · 品质生活</title>
+  <meta name="description" content="周生家具 - 甄选全球优质材质，为您打造理想家居空间。客厅、餐厅、卧室、书房全系列家具展示。">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@300;400;500&family=Noto+Serif+SC:wght@400;500&family=Playfair+Display:wght@400;500&display=swap" rel="stylesheet">
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="css/style.css">
+
+  <!-- Favicon -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🏠</text></svg>">
+</head>
+<body>
+
+  <!-- Loading -->
+  <div class="page-loading" id="page-loading">
+    <div class="loader"></div>
+  </div>
+
+  <!-- Header -->
+  <header class="header">
+    <div class="header-inner">
+      <a href="#/" class="logo">
+        <div class="logo-icon">周</div>
+        <span>周生家具</span>
+      </a>
+
+      <nav class="nav-desktop">
+        <a href="#/" class="nav-link">首页</a>
+        <a href="#/category" class="nav-link">全部家具</a>
+        <a href="#/smart" class="nav-link">智能选品</a>
+        <a href="#/packages" class="nav-link">搭配方案</a>
+        <a href="#/about" class="nav-link">关于我们</a>
+        <a href="#/contact" class="nav-link">联系我们</a>
+      </nav>
+
+      <button class="menu-toggle" aria-label="菜单">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu">
+    <nav class="mobile-nav">
+      <a href="#/" class="mobile-nav-link">首页</a>
+      <a href="#/category" class="mobile-nav-link">全部家具</a>
+      <a href="#/smart" class="mobile-nav-link">智能选品</a>
+      <a href="#/packages" class="mobile-nav-link">搭配方案</a>
+      <a href="#/about" class="mobile-nav-link">关于我们</a>
+      <a href="#/contact" class="mobile-nav-link">联系我们</a>
+    </nav>
+  </div>
+
+  <!-- Main Content -->
+  <main id="main-content"></main>
+
+  <!-- Footer -->
+  <footer class="footer" id="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#/" class="logo">
+            <div class="logo-icon">周</div>
+            <span>周生家具</span>
+          </a>
+          <p style="margin-top:20px">以匠心致初心，以品质致生活。<br>甄选全球优质材质，打造理想家居空间。</p>
+        </div>
+        <div class="footer-col">
+          <h4>家具分类</h4>
+          <a href="#/category/living">客厅家具</a>
+          <a href="#/category/dining">餐厅家具</a>
+          <a href="#/category/bedroom">卧室家具</a>
+          <a href="#/category/study">书房家具</a>
+          <a href="#/category/kids">儿童房</a>
+          <a href="#/category/custom">定制家具</a>
+        </div>
+        <div class="footer-col">
+          <h4>服务支持</h4>
+          <a href="#/smart">智能选品</a>
+          <a href="#/packages">搭配方案</a>
+          <a href="#/contact">预约咨询</a>
+          <a href="#/about">关于我们</a>
+        </div>
+        <div class="footer-col">
+          <h4>联系方式</h4>
+          <a href="tel:400888XXXX">电话：400-888-XXXX</a>
+          <a href="#/contact">地址：XX市XX区XX路XX号</a>
+          <a href="#">营业时间：10:00 - 21:00</a>
+          <a href="#">微信：PureCasa_2024</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2024 周生家具 PURECASA. All rights reserved.</span>
+        <span>到店体验更佳</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to Top -->
+  <div class="back-to-top">↑</div>
+
+  <!-- App Script -->
+  <script src="js/app.js"></script>
+  <script>
+    // Hide loading screen
+    window.addEventListener('load', () => {
+      setTimeout(() => {
+        document.getElementById('page-loading')?.classList.add('hidden');
+      }, 600);
+    });
+  </script>
+</body>
+</html>

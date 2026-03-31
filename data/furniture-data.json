@@ -1,0 +1,709 @@
+{
+  "categories": [
+    {
+      "id": "living",
+      "name": "客厅家具",
+      "icon": "🛋️",
+      "description": "打造温馨舒适的会客空间",
+      "image": "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=800&h=500&fit=crop",
+      "subcategories": ["沙发", "茶几", "电视柜", "边几", "休闲椅", "展示柜"]
+    },
+    {
+      "id": "dining",
+      "name": "餐厅家具",
+      "icon": "🍽️",
+      "description": "品味生活的每一餐",
+      "image": "https://images.unsplash.com/photo-1617806118233-18e1de247200?w=800&h=500&fit=crop",
+      "subcategories": ["餐桌", "餐椅", "餐边柜", "酒柜", "吧台"]
+    },
+    {
+      "id": "bedroom",
+      "name": "卧室家具",
+      "icon": "🛏️",
+      "description": "私密空间的极致舒适",
+      "image": "https://images.unsplash.com/photo-1616594039964-ae9021a400a0?w=800&h=500&fit=crop",
+      "subcategories": ["床", "床头柜", "衣柜", "梳妆台", "斗柜", "床垫"]
+    },
+    {
+      "id": "study",
+      "name": "书房家具",
+      "icon": "📚",
+      "description": "静谧专注的工作空间",
+      "image": "https://images.unsplash.com/photo-1594026112284-02bb6f3352fe?w=800&h=500&fit=crop",
+      "subcategories": ["书桌", "书柜", "办公椅", "文件柜"]
+    },
+    {
+      "id": "kids",
+      "name": "儿童房",
+      "icon": "🧸",
+      "description": "守护成长的梦想空间",
+      "image": "https://images.unsplash.com/photo-1519710164239-da123dc03ef4?w=800&h=500&fit=crop",
+      "subcategories": ["儿童床", "儿童书桌", "衣柜", "玩具柜"]
+    },
+    {
+      "id": "custom",
+      "name": "定制家具",
+      "icon": "✨",
+      "description": "量身定制的专属空间",
+      "image": "https://images.unsplash.com/photo-1631679706909-1844bbd07221?w=800&h=500&fit=crop",
+      "subcategories": ["全屋定制", "衣帽间", "榻榻米", "整墙柜", "阳台柜"]
+    }
+  ],
+  "furniture": [
+    {
+      "id": "f001",
+      "name": "意式极简真皮沙发",
+      "category": "living",
+      "subcategory": "沙发",
+      "tier": "premium",
+      "price": 32800,
+      "description": "意大利进口头层牛皮，高密度回弹海绵填充，碳素钢框架结构。极简线条设计，彰显低调奢华。",
+      "material": "意大利头层牛皮 + 碳素钢框架",
+      "dimensions": "3200×1000×850mm",
+      "color": "深咖 / 奶油白 / 烟灰色",
+      "style": "意式极简",
+      "tags": ["热销", "进口真皮", "设计师款"],
+      "images": [
+        "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=800&h=600&fit=crop",
+        "https://images.unsplash.com/photo-1550254478-ead40cc54513?w=800&h=600&fit=crop",
+        "https://images.unsplash.com/photo-1524758631624-e2822e304c36?w=800&h=600&fit=crop"
+      ],
+      "structure": "碳素钢内框 + 高密度海绵 + 头层牛皮包覆",
+      "featured": true
+    },
+    {
+      "id": "f002",
+      "name": "北欧轻奢布艺沙发",
+      "category": "living",
+      "subcategory": "沙发",
+      "tier": "mid",
+      "price": 15800,
+      "description": "高支高密天鹅绒面料，松木框架，羽绒填充座垫。柔美弧线设计，兼具颜值与舒适。",
+      "material": "进口天鹅绒 + 松木框架",
+      "dimensions": "2800×900×820mm",
+      "color": "莫兰迪绿 / 雾霾蓝 / 米杏色",
+      "style": "北欧轻奢",
+      "tags": ["热销", "柔软舒适"],
+      "images": [
+        "https://images.unsplash.com/photo-1550254478-ead40cc54513?w=800&h=600&fit=crop",
+        "https://images.unsplash.com/photo-1524758631624-e2822e304c36?w=800&h=600&fit=crop",
+        "https://images.unsplash.com/photo-1493663284031-b7e3aefcae8e?w=800&h=600&fit=crop"
+      ],
+      "structure": "松木框架 + 羽绒海绵混合填充 + 天鹅绒包覆",
+      "featured": true
+    },
+    {
+      "id": "f003",
+      "name": "简约科技布沙发",
+      "category": "living",
+      "subcategory": "沙发",
+      "tier": "value",
+      "price": 6800,
+      "description": "防水防污科技布面料，实木框架，高弹海绵。简约百搭，日常打理轻松方便。",
+      "material": "科技布 + 橡胶木框架",
+      "dimensions": "2600×860×800mm",
+      "color": "浅灰 / 深灰 / 驼色",
+      "style": "现代简约",
+      "tags": ["性价比", "易打理"],
+      "images": [
+        "https://images.unsplash.com/photo-1493663284031-b7e3aefcae8e?w=800&h=600&fit=crop",
+        "https://images.unsplash.com/photo-1550254478-ead40cc54513?w=800&h=600&fit=crop",
+        "https://images.unsplash.com/photo-1524758631624-e2822e304c36?w=800&h=600&fit=crop"
+      ],
+      "structure": "橡胶木框架 + 高弹海绵 + 科技布包覆",
+      "featured": false
+    },
+    {
+      "id": "f004",
+      "name": "天然大理石茶几",
+      "category": "living",
+      "subcategory": "茶几",
+      "tier": "premium",
+      "price": 8600,
+      "description": "天然大理石台面，304不锈钢镀钛金框架，每一片纹理独一无二，浑然天成。",
+      "material": "天然大理石 + 不锈钢镀钛金",
+      "dimensions": "1400×800×420mm",
+      "color": "黑白根 / 鱼肚白 / 爵士白",
+      "style": "轻奢现代",
+      "tags": ["天然石材", "设计师款"],
+      "images": [
+        "https://images.unsplash.com/photo-1533090481720-856c6e3c1fdc?w=800&h=600&fit=crop",
+        "https://images.unsplash.com/photo-1611269154421-4e27233ac5c7?w=800&h=600&fit=crop"
+      ],
+      "structure": "不锈钢框架 + 天然大理石台面",
+      "featured": true
+    },
+    {
+      "id": "f005",
+      "name": "岩板简约茶几",
+      "category": "living",
+      "subcategory": "茶几",
+      "tier": "mid",
+      "price": 4200,
+      "description": "进口岩板台面，耐高温耐刮擦，黑色哑光钢脚，极简造型百搭配色。",
+      "material": "进口岩板 + 黑色哑光钢",
+      "dimensions": "1300×700×400mm",
+      "color": "哑光灰 / 水泥灰 / 墨黑",
+      "style": "现代简约",
+      "tags": ["耐磨", "易清洁"],
+      "images": [
+        "https://images.unsplash.com/photo-1611269154421-4e27233ac5c7?w=800&h=600&fit=crop",
+        "https://images.unsplash.com/photo-1533090481720-856c6e3c1fdc?w=800&h=600&fit=crop"
+      ],
+      "structure": "钢脚 + 岩板台面",
+      "featured": false
+    },
+    {
+      "id": "f006",
+      "name": "实木极简茶几",
+      "category": "living",
+      "subcategory": "茶几",
+      "tier": "value",
+      "price": 1800,
+      "description": "北美白橡木，传统榫卯结构，环保水性漆，温润质感，经久耐用。",
+      "material": "北美白橡木 + 水性漆",
+      "dimensions": "1200×600×420mm",
+      "color": "原木色 / 胡桃色",
+      "style": "日式简约",
+      "tags": ["实木", "环保"],
+      "images": [
+        "https://images.unsplash.com/photo-1611269154421-4e27233ac5c7?w=800&h=600&fit=crop",
+        "https://images.unsplash.com/photo-1533090481720-856c6e3c1fdc?w=800&h=600&fit=crop"
+      ],
+      "structure": "白橡木框架 + 榫卯工艺",
+      "featured": false
+    },
+    {
+      "id": "f007",
+      "name": "意式极简电视柜",
+      "category": "living",
+      "subcategory": "电视柜",
+      "tier": "premium",
+      "price": 12600,
+      "description": "意大利岩板台面，悬浮式设计，隐藏式收纳，意大利进口五金配件，科技感与质感并存。",
+      "material": "意大利岩板 + 多层实木 + 进口五金",
+      "dimensions": "2800×450×500mm",
+      "color": "高级灰 / 咖色 / 白色",
+      "style": "意式极简",
+      "tags": ["悬浮设计", "大容量收纳"],
+      "images": [
+        "https://images.unsplash.com/photo-1556228453-efd6c1ff04f6?w=800&h=600&fit=crop",
+        "https://images.unsplash.com/photo-1615874959474-d609969a20ed?w=800&h=600&fit=crop"
+      ],
+      "structure": "多层实木柜体 + 岩板台面 + 隐藏式五金",
+      "featured": true
+    },
+    {
+      "id": "f008",
+      "name": "轻奢岩板电视柜",
+      "category": "living",
+      "subcategory": "电视柜",
+      "tier": "mid",
+      "price": 5800,
+      "description": "岩板台面搭配哑光金属脚，一门到顶设计，储物空间充足，视觉效果统一大气。",
+      "material": "岩板 + 密度板 + 金属脚",
+      "dimensions": "2400×400×450mm",
+      "color": "云石灰 / 暖白色",
+      "style": "现代轻奢",
+      "tags": ["百搭", "大容量"],
+      "images": [
+        "https://images.unsplash.com/photo-1615874959474-d609969a20ed?w=800&h=600&fit=crop",
+        "https://images.unsplash.com/photo-1556228453-efd6c1ff04f6?w=800&h=600&fit=crop"
+      ],
+      "structure": "密度板柜体 + 岩板台面 + 金属脚",
+      "featured": false
+    },
+    {
+      "id": "f009",
+      "name": "实木圆形餐桌",
+      "category": "dining",
+      "subcategory": "餐桌",
+      "tier": "premium",
+      "price": 15800,
+      "description": "缅甸柚木实木，整板切割不拼接，天然木纹温润动人，搭配真皮餐椅更显格调。",
+      "material": "缅甸柚木 + 碳素钢底座",
+      "dimensions": "直径1500×750mm",
+      "color": "柚木原色",
+      "style": "新中式",
+      "tags": ["整板不拼", "收藏级"],
+      "images": [
+        "https://images.unsplash.com/photo-1617806118233-18e1de247200?w=800&h=600&fit=crop",
+        "https://images.unsplash.com/photo-1600585152220-90363fe7e115?w=800&h=600&fit=crop"
+      ],
+      "structure": "整板柚木台面 + 碳素钢旋转底座",
+      "featured": true
+    },
+    {
+      "id": "f010",
+      "name": "岩板方餐桌",
+      "category": "dining",
+      "subcategory": "餐桌",
+      "tier": "mid",
+      "price": 6800,
+      "description": "西班牙进口岩板，耐1200°C高温，一擦即净。可伸缩设计，日常4人、展开6-8人。",
+      "material": "进口岩板 + 不锈钢脚",
+      "dimensions": "1400/1800×800×750mm",
+      "color": "白色 / 灰色 / 黑色",
+      "style": "现代简约",
+      "tags": ["可伸缩", "易清洁"],
+      "images": [
+        "https://images.unsplash.com/photo-1600585152220-90363fe7e115?w=800&h=600&fit=crop",
+        "https://images.unsplash.com/photo-1617806118233-18e1de247200?w=800&h=600&fit=crop"
+      ],
+      "structure": "岩板台面 + 不锈钢伸缩脚",
+      "featured": false
+    },
+    {
+      "id": "f011",
+      "name": "实木长方形餐桌",
+      "category": "dining",
+      "subcategory": "餐桌",
+      "tier": "value",
+      "price": 3200,
+      "description": "橡胶木框架，环保水性漆，简洁线条，结实耐用，适合日常家庭使用。",
+      "material": "橡胶木 + 水性漆",
+      "dimensions": "1600×800×750mm",
+      "color": "原木色 / 胡桃色",
+      "style": "简约实用",
+      "tags": ["经济实惠", "结实耐用"],
+      "images": [
+        "https://images.unsplash.com/photo-1600585152220-90363fe7e115?w=800&h=600&fit=crop",
+        "https://images.unsplash.com/photo-1617806118233-18e1de247200?w=800&h=600&fit=crop"
+      ],
+      "structure": "橡胶木框架 + 榫卯加固",
+      "featured": false
+    },
+    {
+      "id": "f012",
+      "name": "真皮餐椅（四把装）",
+      "category": "dining",
+      "subcategory": "餐椅",
+      "tier": "premium",
+      "price": 9600,
+      "description": "进口头层牛皮坐垫，碳素钢烤漆框架，人体工学弧度，久坐不累，质感出众。",
+      "material": "头层牛皮 + 碳素钢",
+      "dimensions": "520×560×820mm",
+      "color": "黑色 / 棕色 / 白色",
+      "style": "轻奢现代",
+      "tags": ["人体工学", "成套出售"],
+      "images": [
+        "https://images.unsplash.com/photo-1551298370-9d3d53740c72?w=800&h=600&fit=crop",
+        "https://images.unsplash.com/photo-1505843490538-5133c6c7d0e1?w=800&h=600&fit=crop"
+      ],
+      "structure": "碳素钢框架 + 高密度海绵 + 头层牛皮",
+      "featured": true
+    },
+    {
+      "id": "f013",
+      "name": "布艺软包餐椅（四把装）",
+      "category": "dining",
+      "subcategory": "餐椅",
+      "tier": "mid",
+      "price": 4200,
+      "description": "进口雪尼尔面料，松木框架，软包坐垫，多色可选，搭配岩板餐桌，性价比之选。",
+      "material": "雪尼尔布 + 松木框架",
+      "dimensions": "480×530×800mm",
+      "color": "灰绿 / 米色 / 雾霾蓝",
+      "style": "北欧简约",
+      "tags": ["柔软", "成套出售"],
+      "images": [
+        "https://images.unsplash.com/photo-1505843490538-5133c6c7d0e1?w=800&h=600&fit=crop",
+        "https://images.unsplash.com/photo-1551298370-9d3d53740c72?w=800&h=600&fit=crop"
+      ],
+      "structure": "松木框架 + 海绵软包 + 雪尼尔布",
+      "featured": false
+    },
+    {
+      "id": "f014",
+      "name": "轻奢真皮软包床",
+      "category": "bedroom",
+      "subcategory": "床",
+      "tier": "premium",
+      "price": 18800,
+      "description": "进口头层牛皮包覆，高密度排骨架，静音设计，靠背符合人体工学，床头弧度优雅。",
+      "material": "头层牛皮 + 实木排骨架",
+      "dimensions": "2400×2000×1100mm",
+      "color": "深灰 / 奶咖 / 深棕",
+      "style": "意式轻奢",
+      "tags": ["静音排骨架", "真皮包覆"],
+      "images": [
+        "https://images.unsplash.com/photo-1616594039964-ae9021a400a0?w=800&h=600&fit=crop",
+        "https://images.unsplash.com/photo-1522771739844-6a9f6d5f14af?w=800&h=600&fit=crop",
+        "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?w=800&h=600&fit=crop"
+      ],
+      "structure": "实木排骨架 + 高密度海绵靠背 + 头层牛皮",
+      "featured": true
+    },
+    {
+      "id": "f015",
+      "name": "北欧布艺软包床",
+      "category": "bedroom",
+      "subcategory": "床",
+      "tier": "mid",
+      "price": 7800,
+      "description": "进口棉麻面料，极简齐边设计，内置独立袋装弹簧排骨架，承重力强，静音效果好。",
+      "material": "棉麻布料 + 独立袋装弹簧排骨架",
+      "dimensions": "2400×2000×1050mm",
+      "color": "雾灰 / 米白 / 灰绿",
+      "style": "北欧简约",
+      "tags": ["静音", "棉麻质感"],
+      "images": [
+        "https://images.unsplash.com/photo-1522771739844-6a9f6d5f14af?w=800&h=600&fit=crop",
+        "https://images.unsplash.com/photo-1616594039964-ae9021a400a0?w=800&h=600&fit=crop",
+        "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?w=800&h=600&fit=crop"
+      ],
+      "structure": "独立袋装弹簧排骨架 + 海绵靠背 + 棉麻面料",
+      "featured": false
+    },
+    {
+      "id": "f016",
+      "name": "实木简约双人床",
+      "category": "bedroom",
+      "subcategory": "床",
+      "tier": "value",
+      "price": 3600,
+      "description": "新西兰松木，环保水性漆，简洁造型，结实耐用，经济实惠之选。",
+      "material": "新西兰松木 + 水性漆",
+      "dimensions": "2000×1500×900mm",
+      "color": "原木色 / 白色",
+      "style": "日式简约",
+      "tags": ["经济实惠", "环保"],
+      "images": [
+        "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?w=800&h=600&fit=crop",
+        "https://images.unsplash.com/photo-1522771739844-6a9f6d5f14af?w=800&h=600&fit=crop",
+        "https://images.unsplash.com/photo-1616594039964-ae9021a400a0?w=800&h=600&fit=crop"
+      ],
+      "structure": "松木框架 + 实木排骨架",
+      "featured": false
+    },
+    {
+      "id": "f017",
+      "name": "意式轻奢床头柜",
+      "category": "bedroom",
+      "subcategory": "床头柜",
+      "tier": "premium",
+      "price": 3600,
+      "description": "天然大理石台面 + 烤漆柜体，静音缓冲抽屉，LED感应灯带，低调奢华。",
+      "material": "大理石 + 高密度板 + 烤漆",
+      "dimensions": "520×450×500mm",
+      "color": "白色 / 灰色 / 黑色",
+      "style": "意式轻奢",
+      "tags": ["LED灯带", "缓冲抽屉"],
+      "images": [
+        "https://images.unsplash.com/photo-1615874959474-d609969a20ed?w=800&h=600&fit=crop",
+        "https://images.unsplash.com/photo-1556228453-efd6c1ff04f6?w=800&h=600&fit=crop"
+      ],
+      "structure": "高密度板柜体 + 大理石台面 + 缓冲五金",
+      "featured": false
+    },
+    {
+      "id": "f018",
+      "name": "到顶平开门衣柜",
+      "category": "bedroom",
+      "subcategory": "衣柜",
+      "tier": "premium",
+      "price": 22000,
+      "description": "到顶设计无卫生死角，进口五金铰链，内含智能感应灯，分区合理，挂衣叠放互不干扰。",
+      "material": "多层实木 + 进口五金 + 烤漆门板",
+      "dimensions": "2800×600×2400mm",
+      "color": "暖灰 / 奶白 / 莫兰迪色",
+      "style": "现代轻奢",
+      "tags": ["到顶设计", "智能灯光"],
+      "images": [
+        "https://images.unsplash.com/photo-1558997519-83ea9252edf8?w=800&h=600&fit=crop",
+        "https://images.unsplash.com/photo-1558618666-fcd25c85f82e?w=800&h=600&fit=crop"
+      ],
+      "structure": "多层实木柜体 + 烤漆门板 + 进口五金",
+      "featured": true
+    },
+    {
+      "id": "f019",
+      "name": "实木书桌",
+      "category": "study",
+      "subcategory": "书桌",
+      "tier": "premium",
+      "price": 9800,
+      "description": "黑胡桃木实木桌面，碳素钢桌腿，内置理线槽，桌面厚度40mm，沉稳大气。",
+      "material": "北美黑胡桃木 + 碳素钢",
+      "dimensions": "1800×800×750mm",
+      "color": "黑胡桃原色",
+      "style": "新中式 / 现代简约",
+      "tags": ["整板桌面", "理线设计"],
+      "images": [
+        "https://images.unsplash.com/photo-1594026112284-02bb6f3352fe?w=800&h=600&fit=crop",
+        "https://images.unsplash.com/photo-1518455027359-f3f8164ba6bd?w=800&h=600&fit=crop"
+      ],
+      "structure": "整板黑胡桃木 + 碳素钢桌腿 + 内置理线槽",
+      "featured": true
+    },
+    {
+      "id": "f020",
+      "name": "实木书柜",
+      "category": "study",
+      "subcategory": "书柜",
+      "tier": "mid",
+      "price": 8600,
+      "description": "白橡木框架，钢化玻璃门，可调节层板，带锁储物柜，书房收纳利器。",
+      "material": "白橡木 + 钢化玻璃",
+      "dimensions": "1200×400×2000mm",
+      "color": "白橡色",
+      "style": "北欧简约",
+      "tags": ["可调层板", "带锁储物"],
+      "images": [
+        "https://images.unsplash.com/photo-1594026112284-02bb6f3352fe?w=800&h=600&fit=crop",
+        "https://images.unsplash.com/photo-1518455027359-f3f8164ba6bd?w=800&h=600&fit=crop"
+      ],
+      "structure": "白橡木框架 + 钢化玻璃门 + 可调层板",
+      "featured": false
+    },
+    {
+      "id": "f021",
+      "name": "人体工学办公椅",
+      "category": "study",
+      "subcategory": "办公椅",
+      "tier": "premium",
+      "price": 6800,
+      "description": "全网面透气设计，4D扶手可调，自适应腰靠，头枕多角度调节，通过BIFMA认证。",
+      "material": "进口杜邦网 + 铝合金底座",
+      "dimensions": "680×680×1100-1200mm",
+      "color": "黑色 / 灰色 / 白色",
+      "style": "科技现代",
+      "tags": ["人体工学", "BIFMA认证"],
+      "images": [
+        "https://images.unsplash.com/photo-1592078615290-033ee584e267?w=800&h=600&fit=crop",
+        "https://images.unsplash.com/photo-1580480055273-228ff5388ef8?w=800&h=600&fit=crop"
+      ],
+      "structure": "铝合金底盘 + 网面椅背 + 4D扶手",
+      "featured": false
+    },
+    {
+      "id": "f022",
+      "name": "儿童松木上下床",
+      "category": "kids",
+      "subcategory": "儿童床",
+      "tier": "mid",
+      "price": 5800,
+      "description": "新西兰松木，圆角设计防磕碰，加厚护栏，攀爬梯可左右互换，环保水性漆。",
+      "material": "新西兰松木 + 水性漆",
+      "dimensions": "2000×1200×1600mm",
+      "color": "原木色 / 白色",
+      "style": "北欧简约",
+      "tags": ["圆角设计", "安全护栏"],
+      "images": [
+        "https://images.unsplash.com/photo-1519710164239-da123dc03ef4?w=800&h=600&fit=crop"
+      ],
+      "structure": "松木框架 + 加厚护栏 + 可换位爬梯",
+      "featured": false
+    },
+    {
+      "id": "f023",
+      "name": "全屋定制套餐",
+      "category": "custom",
+      "subcategory": "全屋定制",
+      "tier": "premium",
+      "price": 88000,
+      "description": "全屋空间一站式定制，包含入户柜、客厅柜、餐厅柜、卧室衣柜、书房柜、阳台柜。进口板材，环保E0级，德国豪迈封边。",
+      "material": "进口板材 + 德国豪迈封边",
+      "dimensions": "按需定制",
+      "color": "多种花色可选",
+      "style": "按需设计",
+      "tags": ["全屋", "E0级环保", "按需定制"],
+      "images": [
+        "https://images.unsplash.com/photo-1631679706909-1844bbd07221?w=800&h=600&fit=crop",
+        "https://images.unsplash.com/photo-1558997519-83ea9252edf8?w=800&h=600&fit=crop"
+      ],
+      "structure": "按户型量身设计",
+      "featured": true
+    },
+    {
+      "id": "f024",
+      "name": "意式休闲单椅",
+      "category": "living",
+      "subcategory": "休闲椅",
+      "tier": "premium",
+      "price": 8800,
+      "description": "意大利进口牛皮，碳素钢弧形底座，可旋转设计，天鹅绒抱枕搭配，优雅与舒适并存。",
+      "material": "进口真皮 + 碳素钢",
+      "dimensions": "780×800×920mm",
+      "color": "深咖 / 墨绿 / 驼色",
+      "style": "意式轻奢",
+      "tags": ["可旋转", "设计师款"],
+      "images": [
+        "https://images.unsplash.com/photo-1505843490538-5133c6c7d0e1?w=800&h=600&fit=crop",
+        "https://images.unsplash.com/photo-1567538096630-e0c55bd6374c?w=800&h=600&fit=crop"
+      ],
+      "structure": "碳素钢旋转底座 + 高密度海绵 + 真皮",
+      "featured": true
+    },
+    {
+      "id": "f025",
+      "name": "轻奢餐边柜",
+      "category": "dining",
+      "subcategory": "餐边柜",
+      "tier": "mid",
+      "price": 4800,
+      "description": "岩板台面，玻璃展示门 + 实木收纳门，抽屉分区合理，可放置咖啡机、酒具等。",
+      "material": "岩板 + 玻璃 + 实木贴皮",
+      "dimensions": "1600×420×850mm",
+      "color": "暖灰 / 奶白",
+      "style": "现代轻奢",
+      "tags": ["展示收纳", "分区合理"],
+      "images": [
+        "https://images.unsplash.com/photo-1556228453-efd6c1ff04f6?w=800&h=600&fit=crop"
+      ],
+      "structure": "密度板柜体 + 岩板台面 + 玻璃门",
+      "featured": false
+    },
+    {
+      "id": "f026",
+      "name": "梳妆台套装",
+      "category": "bedroom",
+      "subcategory": "梳妆台",
+      "tier": "mid",
+      "price": 3800,
+      "description": "梳妆台 + 凳子套装，大容量抽屉收纳，可自带LED化妆镜，简约设计百搭卧室。",
+      "material": "密度板 + 岩板台面",
+      "dimensions": "1100×450×1350mm",
+      "color": "白色 / 灰色",
+      "style": "现代简约",
+      "tags": ["套装", "LED镜"],
+      "images": [
+        "https://images.unsplash.com/photo-1615874959474-d609969a20ed?w=800&h=600&fit=crop"
+      ],
+      "structure": "密度板柜体 + 岩板台面 + LED化妆镜",
+      "featured": false
+    },
+    {
+      "id": "f027",
+      "name": "金属边几",
+      "category": "living",
+      "subcategory": "边几",
+      "tier": "mid",
+      "price": 2200,
+      "description": "大理石纹台面，金色金属框架，轻巧灵动，可随手移动，沙发旁的最佳搭档。",
+      "material": "大理石纹板 + 铁艺烤漆",
+      "dimensions": "500×500×600mm",
+      "color": "金色 + 白色",
+      "style": "轻奢现代",
+      "tags": ["可移动", "轻巧"],
+      "images": [
+        "https://images.unsplash.com/photo-1533090481720-856c6e3c1fdc?w=800&h=600&fit=crop"
+      ],
+      "structure": "铁艺框架 + 大理石纹板台面",
+      "featured": false
+    },
+    {
+      "id": "f028",
+      "name": "实木儿童书桌",
+      "category": "kids",
+      "subcategory": "儿童书桌",
+      "tier": "value",
+      "price": 2400,
+      "description": "可升降桌面，适合不同年龄段儿童，实木桌面环保无异味，附带书架和笔槽。",
+      "material": "松木 + 水性漆",
+      "dimensions": "1200×600×550-750mm（可调）",
+      "color": "原木色 / 白色",
+      "style": "简约实用",
+      "tags": ["可升降", "环保"],
+      "images": [
+        "https://images.unsplash.com/photo-1519710164239-da123dc03ef4?w=800&h=600&fit=crop"
+      ],
+      "structure": "松木框架 + 可升降金属脚",
+      "featured": false
+    },
+    {
+      "id": "f029",
+      "name": "整墙书柜展示柜",
+      "category": "study",
+      "subcategory": "书柜",
+      "tier": "premium",
+      "price": 18600,
+      "description": "整墙到顶设计，开放格+封闭门结合，可内置灯带，展示与收纳兼顾，气场十足。",
+      "material": "黑胡桃木 + 钢化玻璃 + LED灯带",
+      "dimensions": "3000×400×2400mm",
+      "color": "黑胡桃色",
+      "style": "新中式 / 现代轻奢",
+      "tags": ["整墙到顶", "灯带"],
+      "images": [
+        "https://images.unsplash.com/photo-1518455027359-f3f8164ba6bd?w=800&h=600&fit=crop"
+      ],
+      "structure": "实木框架 + 钢化玻璃门 + LED灯带",
+      "featured": true
+    },
+    {
+      "id": "f030",
+      "name": "榻榻米定制套餐",
+      "category": "custom",
+      "subcategory": "榻榻米",
+      "tier": "mid",
+      "price": 15800,
+      "description": "榻榻米地台 + 衣柜 + 书桌一体化设计，小户型空间利用神器，储物空间充足。",
+      "material": "实木多层板 + 环保椰棕垫",
+      "dimensions": "按需定制",
+      "color": "原木色 / 白色",
+      "style": "日式简约",
+      "tags": ["小户型", "多功能"],
+      "images": [
+        "https://images.unsplash.com/photo-1631679706909-1844bbd07221?w=800&h=600&fit=crop"
+      ],
+      "structure": "实木地台 + 一体化柜体",
+      "featured": false
+    }
+  ],
+  "packages": [
+    {
+      "id": "p001",
+      "name": "客厅豪华套装",
+      "category": "living",
+      "tier": "premium",
+      "description": "意式极简风格客厅全套配置，真皮沙发 + 大理石茶几 + 极简电视柜 + 休闲单椅",
+      "items": ["f001", "f004", "f007", "f024"],
+      "tags": ["豪华客厅", "设计师推荐"]
+    },
+    {
+      "id": "p002",
+      "name": "客厅轻奢套装",
+      "category": "living",
+      "tier": "mid",
+      "description": "北欧轻奢风格客厅配置，布艺沙发 + 岩板茶几 + 岩板电视柜 + 金属边几",
+      "items": ["f002", "f005", "f008", "f027"],
+      "tags": ["轻奢客厅", "高性价比"]
+    },
+    {
+      "id": "p003",
+      "name": "餐厅高端套装",
+      "category": "dining",
+      "tier": "premium",
+      "description": "实木圆桌 + 真皮餐椅四把 + 轻奢餐边柜",
+      "items": ["f009", "f012", "f025"],
+      "tags": ["高端餐厅", "待客首选"]
+    },
+    {
+      "id": "p004",
+      "name": "餐厅实用套装",
+      "category": "dining",
+      "tier": "value",
+      "description": "实木方桌 + 布艺餐椅四把，经济实惠之选",
+      "items": ["f011", "f013"],
+      "tags": ["经济实惠", "日常家用"]
+    },
+    {
+      "id": "p005",
+      "name": "卧室轻奢套装",
+      "category": "bedroom",
+      "tier": "premium",
+      "description": "真皮软包床 + 轻奢床头柜一对 + 到顶衣柜 + 梳妆台套装",
+      "items": ["f014", "f017", "f018", "f026"],
+      "tags": ["轻奢卧室", "全套配置"]
+    },
+    {
+      "id": "p006",
+      "name": "书房高端套装",
+      "category": "study",
+      "tier": "premium",
+      "description": "黑胡桃实木书桌 + 整墙书柜 + 人体工学办公椅",
+      "items": ["f019", "f029", "f021"],
+      "tags": ["高端书房", "专业配置"]
+    }
+  ]
+}
